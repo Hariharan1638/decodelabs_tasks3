@@ -1,0 +1,3 @@
+# No external libraries required!
+# This project uses only Python standard library (math module).
+# Python 3.x is all you need.
