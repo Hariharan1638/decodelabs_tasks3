@@ -8,7 +8,8 @@ A content-based filtering recommendation system that maps your skills to the bes
 ## Folder Structure
 
 ```
-tech_stack_recommender/
+
+recommender/
 │
 ├── recommender.py      # Main recommendation engine
 ├── README.md           # Project documentation
